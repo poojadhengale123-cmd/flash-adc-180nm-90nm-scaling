@@ -79,12 +79,6 @@ A 3-bit Flash ADC performs single-step conversion using $2^N - 1 = 7$ parallel c
 
 ---
 
-## Reproducing the Linearity Analysis
-
-```bash
-pip install -r scripts/requirements.txt
-python scripts/linearity_analysis.py
-```
 
 ## Created By
 - **Pooja Dhengale**
